@@ -1,181 +1,103 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Martex | Ensamble & Soluciones PC</title>
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
 
-        body {
-            background-color: #0f172a;
-            color: #f8fafc;
-            line-height: 1.6;
-        }
-
-        header {
-            background: linear-gradient(135deg, #1e293b, #0f172a);
-            text-align: center;
-            padding: 3rem 1rem;
-            border-bottom: 3px solid #0284c7;
-        }
-
-        header h1 {
-            font-size: 2.8rem;
-            color: #38bdf8;
-            letter-spacing: 2px;
-        }
-
-        header p {
-            font-size: 1.2rem;
-            color: #94a3b8;
-            margin-top: 0.5rem;
-        }
-
-        .container {
-            max-width: 1000px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-        }
-
-        @media (min-width: 768px) {
-            .grid {
-                grid-template-columns: 1fr 1fr;
-            }
-        }
-
-        .card {
-            border-radius: 12px;
-            padding: 1.8rem;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-        }
-
-        .dos {
-            background-color: #064e3b;
-            border: 1px solid #059669;
-        }
-
-        .donts {
-            background-color: #7f1d1d;
-            border: 1px solid #dc2626;
-        }
-
-        .card h2 {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .card ul {
-            list-style: none;
-        }
-
-        .card li {
-            margin-bottom: 0.8rem;
-            padding-left: 1.5rem;
-            position: relative;
-        }
-
-        .dos li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: #34d399;
-            font-weight: bold;
-        }
-
-        .donts li::before {
-            content: "✕";
-            position: absolute;
-            left: 0;
-            color: #f87171;
-            font-weight: bold;
-        }
-
-        .contact-btn {
-            display: block;
-            width: fit-content;
-            margin: 2.5rem auto;
-            padding: 1rem 2rem;
-            background-color: #0284c7;
-            color: #fff;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 8px;
-            transition: background 0.3s;
-        }
-
-        .contact-btn:hover {
-            background-color: #0369a1;
-        }
-
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            background-color: #1e293b;
-            color: #64748b;
-            font-size: 0.9rem;
-        }
-    </style>
+}
+</style>
 </head>
+
 <body>
 
-    <header>
-        <h1>MARTEX</h1>
-        <p>Ensamble, Mantenimiento & Soluciones de Computación a Tu Medida</p>
-    </header>
+<header>
+    <h1>◆ PENDEJALIST GD</h1>
+    <p class="subtitle">La pendeja list</p>
 
-    <div class="container">
-        <div class="grid">
-            
-            <div class="card dos">
-                <h2>Lo Que SÍ Hacemos</h2>
-                <ul>
-                    <li>Asesoría personalizada para cotizar y elegir componentes según tu presupuesto.</li>
-                    <li>Ensamblado profesional de computadoras (Gaming, Oficina, Edición) con gestión de cables impecable.</li>
-                    <li>Mantenimiento preventivo, limpieza profunda y cambio de pasta térmica.</li>
-                    <li>Actualización de componentes (RAM, SSD, Tarjetas de Video, Fuentes de Poder).</li>
-                    <li>Instalación y optimización de Sistema Operativo y controladores oficiales.</li>
-                    <li>Pruebas de rendimiento y temperatura antes de cada entrega.</li>
-                     <li>Horarios de Atención Clara: Publica tu horario en la puerta del local y en Google Maps (ejemplo: Lunes a Viernes de 3:00 PM a 8:00 PM / Sábados y Domingos todo el día).</li>
-                </ul>
-            </div>
+    <div class="controls">
+        <label>Color de interfaz</label>
+        <select onchange="changeTheme(this.value)">
+            <option value="black">Negro</option>
+            <option value="white">Blanco</option>
+            <option value="purple">Morado</option>
+            <option value="blue">Azul</option>
+            <option value="green">Verde</option>
+        </select>
+    </div>
+</header>
 
-            <div class="card donts">
-                <h2>Lo Que NO Hacemos</h2>
-                <ul>
-                    <li>No instalamos programas ni software pirata con licencias ilegales.</li>
-                    <li>No trabajamos con componentes usados sin previo diagnóstico o autorización.</li>
-                    <li>No realizamos reparaciones de microelectrónica en placas madre de laptops.</li>
-                    <li>No recibimos equipos sin entregar un comprobante digital de recepción.</li>
-                    <li>No realizamos entregas ni ensambles de urgencia sin pruebas previas de calidad.</li>
-                </ul>
-            </div>
+<section class="level">
+    <h2>🌊 wavewava</h2>
 
+    <!-- IMAGEN DEL NIVEL -->
+    <img
+        class="level-image"
+        src="file:///C:/Users/Alannnnn/Pictures/Roblox/RobloxScreenShot20261124_105134999.png"
+        alt=""
+    >
+
+    <div class="info">
+        <div>
+            <span class="label">Nombre</span>
+            <span class="value">wavewava</span>
         </div>
 
-        <a href="https://wa.me/" class="contact-btn" target="_blank">Cotizar mi PC por WhatsApp</a>
-        <a href="https://wa.me/593997011847?text=Hola%20Martex,%20quisiera%20más%20información" class="whatsapp-float" target="_blank">
-    💬
-</a>
+        <div>
+            <span class="label">ID</span>
+            <span class="value">1293812</span>
+        </div>
+
+        <div>
+            <span class="label">Dificultad</span>
+            <span class="value">Easy Demon</span>
+        </div>
+
+        <div>
+            <span class="label">Calificación</span>
+            <span class="value">★★★★★ (5/5)</span>
+        </div>
+
+        <div>
+            <span class="label">Top</span>
+            <span class="value top">#1</span>
+        </div>
     </div>
 
-    <footer>
-        <p>&copy; 2026 Martex PC Solutions. Todos los derechos reservados.</p>
-    </footer>
+    <div style="margin-top:20px;text-align:left">
+        <label>URL de imagen del nivel</label>
+        <input
+            type="url"
+            placeholder="https://ejemplo.com/imagen.png"
+            oninput="updateImage(this.value)"
+        >
+    </div>
+</section>
 
-</body>
-</html>
+<footer>
+    PENDEJALIST GD · Geometry Dash
+</footer>
+
+<script>
+function changeTheme(theme) {
+    const themes = {
+        black: ["#090909","#171717","#fff"],
+        white: ["#f5f5f5","#fff","#111"],
+        purple: ["#160d24","#261638","#fff"],
+        blue: ["#071827","#102a40","#fff"],
+        green: ["#071b12","#102c1d","#fff"]
+    };
+
+    const c = themes[theme];
+    document.documentElement.style.setProperty("--bg",c[0]);
+    document.documentElement.style.setProperty("--card",c[1]);
+    document.documentElement.style.setProperty("--text",c[2]);
+}
+
+function updateImage(url) {
+    if (!url.trim()) return;
+
+    try {
+        const parsed = new URL(url);
+        if (!["http:", "https:"].includes(parsed.protocol)) return;
+
+        document.querySelector(".level-image").src = url;
+    } catch {
+        // URL no válida
+    }
+}
+</script>
